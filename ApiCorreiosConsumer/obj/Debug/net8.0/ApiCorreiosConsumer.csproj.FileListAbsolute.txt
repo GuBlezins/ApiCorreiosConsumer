@@ -1,0 +1,14 @@
+C:\Users\gusta\source\repos\ApiCorreiosConsumer\ApiCorreiosConsumer\bin\Debug\net8.0\ApiCorreiosConsumer.exe
+C:\Users\gusta\source\repos\ApiCorreiosConsumer\ApiCorreiosConsumer\bin\Debug\net8.0\ApiCorreiosConsumer.deps.json
+C:\Users\gusta\source\repos\ApiCorreiosConsumer\ApiCorreiosConsumer\bin\Debug\net8.0\ApiCorreiosConsumer.runtimeconfig.json
+C:\Users\gusta\source\repos\ApiCorreiosConsumer\ApiCorreiosConsumer\bin\Debug\net8.0\ApiCorreiosConsumer.dll
+C:\Users\gusta\source\repos\ApiCorreiosConsumer\ApiCorreiosConsumer\bin\Debug\net8.0\ApiCorreiosConsumer.pdb
+C:\Users\gusta\source\repos\ApiCorreiosConsumer\ApiCorreiosConsumer\obj\Debug\net8.0\ApiCorreiosConsumer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gusta\source\repos\ApiCorreiosConsumer\ApiCorreiosConsumer\obj\Debug\net8.0\ApiCorreiosConsumer.AssemblyInfoInputs.cache
+C:\Users\gusta\source\repos\ApiCorreiosConsumer\ApiCorreiosConsumer\obj\Debug\net8.0\ApiCorreiosConsumer.AssemblyInfo.cs
+C:\Users\gusta\source\repos\ApiCorreiosConsumer\ApiCorreiosConsumer\obj\Debug\net8.0\ApiCorreiosConsumer.csproj.CoreCompileInputs.cache
+C:\Users\gusta\source\repos\ApiCorreiosConsumer\ApiCorreiosConsumer\obj\Debug\net8.0\ApiCorreiosConsumer.dll
+C:\Users\gusta\source\repos\ApiCorreiosConsumer\ApiCorreiosConsumer\obj\Debug\net8.0\refint\ApiCorreiosConsumer.dll
+C:\Users\gusta\source\repos\ApiCorreiosConsumer\ApiCorreiosConsumer\obj\Debug\net8.0\ApiCorreiosConsumer.pdb
+C:\Users\gusta\source\repos\ApiCorreiosConsumer\ApiCorreiosConsumer\obj\Debug\net8.0\ApiCorreiosConsumer.genruntimeconfig.cache
+C:\Users\gusta\source\repos\ApiCorreiosConsumer\ApiCorreiosConsumer\obj\Debug\net8.0\ref\ApiCorreiosConsumer.dll

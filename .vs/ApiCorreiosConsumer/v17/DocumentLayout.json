@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gusta\\source\\repos\\ApiCorreiosConsumer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A9AD0E97-A361-47E8-881E-2CA5A53EDE4F}|ApiCorreiosConsumer\\ApiCorreiosConsumer.csproj|c:\\users\\gusta\\source\\repos\\apicorreiosconsumer\\apicorreiosconsumer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9AD0E97-A361-47E8-881E-2CA5A53EDE4F}|ApiCorreiosConsumer\\ApiCorreiosConsumer.csproj|solutionrelative:apicorreiosconsumer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9AD0E97-A361-47E8-881E-2CA5A53EDE4F}|ApiCorreiosConsumer\\ApiCorreiosConsumer.csproj|c:\\users\\gusta\\source\\repos\\apicorreiosconsumer\\apicorreiosconsumer\\models\\endereco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9AD0E97-A361-47E8-881E-2CA5A53EDE4F}|ApiCorreiosConsumer\\ApiCorreiosConsumer.csproj|solutionrelative:apicorreiosconsumer\\models\\endereco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Endereco.cs",
+              "DocumentMoniker": "C:\\Users\\gusta\\source\\repos\\ApiCorreiosConsumer\\ApiCorreiosConsumer\\Models\\Endereco.cs",
+              "RelativeDocumentMoniker": "ApiCorreiosConsumer\\Models\\Endereco.cs",
+              "ToolTip": "C:\\Users\\gusta\\source\\repos\\ApiCorreiosConsumer\\ApiCorreiosConsumer\\Models\\Endereco.cs",
+              "RelativeToolTip": "ApiCorreiosConsumer\\Models\\Endereco.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T14:48:22.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gusta\\source\\repos\\ApiCorreiosConsumer\\ApiCorreiosConsumer\\Program.cs",
+              "RelativeDocumentMoniker": "ApiCorreiosConsumer\\Program.cs",
+              "ToolTip": "C:\\Users\\gusta\\source\\repos\\ApiCorreiosConsumer\\ApiCorreiosConsumer\\Program.cs",
+              "RelativeToolTip": "ApiCorreiosConsumer\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T14:47:41.607Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
